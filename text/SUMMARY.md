@@ -26,4 +26,4 @@
 - [0099-ip-is-in-range-list](0099-ip-is-in-range-list.md)
 - [0110-expand-datetime-serialization](0110-expand-datetime-serialization.md)
 - [0116-entity-validation-schema-fragments](0116-entity-validation-schema-fragments.md)
-- [0121-partial-schema-policy-validation-tpe](0121-partial-schema-policy-validation-tpe.md)
+- [0121-partial-validation](0121-partial-validation.md)
